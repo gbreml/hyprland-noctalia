@@ -1,3 +1,5 @@
+#isso daqui fica em .local/state/noctalia
+
 config_version = 20
 
 [audio]
