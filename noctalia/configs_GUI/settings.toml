@@ -1,0 +1,317 @@
+config_version = 20
+
+[audio]
+spectrum_frame_rate = 144
+
+[bar.default]
+background_opacity = 0.19999999552965164
+capsule_opacity = 0.29999999329447746
+center = [ "group:g1" ]
+end = [ "tray", "group:g4", "screenshot", "group:g3", "control-center", "session" ]
+font_family = "JetBrainsMono Nerd Font Propo"
+margin_ends = 0
+position = "left"
+radius = 80
+scale = 1.0500000081956387
+start = [ "launcher", "group:g2" ]
+thickness = 52
+widget_spacing = 9
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g1"
+    members = [ "clock", "date" ]
+    opacity = 0.0
+    padding = 17.0
+    widget_spacing = 0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g2"
+    members = [ "workspaces", "ram" ]
+    opacity = 0.20000000298023224
+    padding = 12.0
+
+    [[bar.default.capsule_group]]
+    accordion = true
+    accordion_direction = "end"
+    border_width = 0.0
+    enabled = true
+    fill = "surface_container"
+    id = "g3"
+    members = [ "mpvpaper", "wallpaper" ]
+    opacity = 0.0
+    padding = 6.0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g4"
+    members = [ "volume", "input_volume", "notifications" ]
+    opacity = 0.20000000298023224
+    padding = 17.0
+
+[[control_center.shortcuts]]
+type = "caffeine"
+
+[[control_center.shortcuts]]
+type = "nightlight"
+
+[[control_center.shortcuts]]
+type = "noctalia/mpvpaper:shortcut"
+
+[[control_center.shortcuts]]
+type = "wallpaper"
+
+[[control_center.shortcuts]]
+type = "notification"
+
+[[control_center.shortcuts]]
+type = "clipboard"
+
+[desktop_widgets]
+enabled = false
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[dock]
+auto_hide = true
+reserve_space = false
+
+[idle]
+pre_action_fade_seconds = 0
+
+[location]
+auto_locate = true
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@HDMI-A-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[notification]
+background_opacity = 0.3999999910593033
+border = false
+
+[plugin_settings."noctalia/mpvpaper"]
+picker_placement = "floating"
+video_directory = "/home/gbreml/Imagens/Wallpapers(videos)"
+
+[plugins]
+enabled = [ "noctalia/wallpaper_depth", "noctalia/bongocat", "noctalia/mpvpaper" ]
+
+[shell]
+avatar_path = "/home/gbreml/Imagens/images/nsei.jpg"
+button_borders = false
+card_borders = false
+corner_radius_scale = 2.0
+font_family = "JetBrainsMono Nerd Font Propo"
+input_borders = false
+password_style = "random"
+polkit_agent = true
+popup_borders = false
+
+    [shell.animation]
+    speed = 0.6000000089406967
+
+    [shell.launcher]
+    categories = false
+    category_icons_only = true
+    default_view = "all"
+    fetch_exchange_rates = false
+    layout = "simple"
+    pinned = [
+        "steam",
+        "com.microsoft.VSCode",
+        "spotify",
+        "me3_manager_1.4.5_linux",
+        "librewolf",
+        "bbport",
+        "vscodium-wayland"
+    ]
+    show_icons = false
+
+    [shell.panel]
+    border_width = 0.0
+    control_center_placement = "floating"
+    floating_layer = "top"
+    open_near_click_session = true
+    session_placement = "floating"
+    transparency_mode = "glass"
+    wallpaper_placement = "floating"
+    wallpaper_show_names = false
+
+    [shell.screen_corners]
+    enabled = true
+    size = 50
+
+    [shell.screenshot]
+    directory = "/home/gbreml/Imagens/Screenshots"
+
+    [shell.session]
+    show_shortcuts = false
+
+        [[shell.session.actions]]
+        action = "logout"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "2"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "reboot"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "4"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "shutdown"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "5"
+        variant = "destructive"
+
+[theme]
+builtin = "Noctalia"
+community_palette = "Monochrome"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "alacritty", "btop", "foot", "gtk3", "gtk4", "ghostty", "hyprland", "kitty", "luciole", "niri", "qt" ]
+    community_ids = [ "spicetify", "pywalfox", "discord", "gimp", "libreoffice", "neovim", "cachyos-pi", "hyprtoolkit", "thunar" ]
+
+[wallpaper]
+directory = "/home/gbreml/Imagens/Wallpapers"
+
+    [wallpaper.default]
+    path = "/home/gbreml/Imagens/Wallpapers/flowers.png"
+
+    [wallpaper.last]
+    path = "/home/gbreml/Imagens/Wallpapers/flowers.png"
+
+    [wallpaper.monitors.HDMI-A-1]
+    path = "/home/gbreml/Imagens/Wallpapers/flowers.png"
+
+    [[wallpaper.favorite]]
+    community_palette = "Monochrome"
+    palette_source = "community"
+    path = "/home/gbreml/Imagens/Wallpapers/image-296.png"
+    theme_mode = "light"
+
+    [[wallpaper.favorite]]
+    palette_source = "wallpaper"
+    path = "/home/gbreml/Imagens/Wallpapers/dark_souls3.jpg"
+    theme_mode = "dark"
+    wallpaper_scheme = "m3-content"
+
+    [[wallpaper.favorite]]
+    palette_source = "wallpaper"
+    path = "/home/gbreml/Imagens/Wallpapers/flowers.png"
+    theme_mode = "dark"
+    wallpaper_scheme = "m3-content"
+
+[widget.date]
+custom_label = "__"
+
+[widget.input_volume]
+peek = true
+
+[widget.launcher]
+glyph = "navigation-filled"
+
+[widget.media]
+hide_album_art = true
+hide_when_no_media = true
+
+[widget.mpvpaper]
+glyph = "wallpaper-selector"
+type = "noctalia/mpvpaper:mpvpaper"
+
+[widget.ram]
+show_value = false
+stat = "ram_pct"
+
+[widget.screenshot]
+glyph = "camera"
+
+    [widget.screenshot.actions]
+    left = "screenshot-annotate"
+    middle = "screenshot-window"
+
+[widget.session]
+color = "#E87373"
+scale = 1.2000000000000002
+
+[widget.tray]
+detached_panel = true
+drawer = true
+drawer_background_opacity = 0.4
+drawer_item_size = 18.0
+glyph_position = "after"
+
+[widget.volume]
+peek = true
+
+[widget.wallpaper]
+glyph = "movie"
+
+[widget.workspaces]
+active_pill_size = 1.85
+capsule = true
+capsule_opacity = 0.15
+capsule_padding = 9
+show_labels = false
